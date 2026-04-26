@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="title desc">
+  <title id="title">IELTS study desk</title>
+  <desc id="desc">A desk scene with headphones, study cards, a timer, and IELTS notes.</desc>
+  <defs>
+    <linearGradient id="desk" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dff6f2"/>
+      <stop offset="1" stop-color="#e8eefb"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#18212f" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <rect width="680" height="520" rx="34" fill="url(#desk)"/>
+  <rect x="58" y="348" width="564" height="56" rx="18" fill="#9fc9c4" opacity=".55"/>
+
+  <g filter="url(#shadow)">
+    <rect x="124" y="104" width="308" height="256" rx="18" fill="#ffffff"/>
+    <rect x="154" y="138" width="104" height="22" rx="7" fill="#0f766e"/>
+    <rect x="154" y="184" width="220" height="12" rx="6" fill="#d9e1ea"/>
+    <rect x="154" y="214" width="190" height="12" rx="6" fill="#d9e1ea"/>
+    <rect x="154" y="244" width="232" height="12" rx="6" fill="#d9e1ea"/>
+    <rect x="154" y="286" width="82" height="40" rx="8" fill="#f2b84b"/>
+    <rect x="252" y="286" width="82" height="40" rx="8" fill="#fb806d"/>
+    <rect x="350" y="286" width="42" height="40" rx="8" fill="#6ea8ff"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="390" y="172" width="170" height="210" rx="18" fill="#18212f"/>
+    <circle cx="475" cy="260" r="62" fill="#ffffff" opacity=".1"/>
+    <path d="M432 258a43 43 0 0 1 86 0v34a20 20 0 0 1-20 20h-5v-54h39" fill="none" stroke="#2dd4bf" stroke-width="14" stroke-linecap="round"/>
+    <path d="M518 258a43 43 0 0 0-86 0v34a20 20 0 0 0 20 20h5v-54h-39" fill="none" stroke="#2dd4bf" stroke-width="14" stroke-linecap="round"/>
+    <rect x="427" y="130" width="88" height="56" rx="12" fill="#ffffff"/>
+    <text x="471" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#18212f">IELTS</text>
+    <text x="471" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#657084">7.0</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="92" y="354" width="156" height="86" rx="16" fill="#ffffff"/>
+    <rect x="116" y="380" width="88" height="11" rx="5.5" fill="#0f766e"/>
+    <rect x="116" y="405" width="108" height="10" rx="5" fill="#d9e1ea"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="545" cy="390" r="55" fill="#ffffff"/>
+    <circle cx="545" cy="390" r="38" fill="#f5f7fb"/>
+    <path d="M545 368v25l19 14" fill="none" stroke="#dc5f4d" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <path d="M86 89c25-24 64-27 91-7M518 72c35 3 64 26 77 58M94 464c38 18 82 18 120 0" fill="none" stroke="#0f766e" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+</svg>

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IELTS Prep Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="IELTS Prep Studio home">
+        <span class="brand-mark">I</span>
+        <span>IELTS Prep Studio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#practice">Practice</a>
+        <a href="#planner">Planner</a>
+        <a href="#prompts">Prompts</a>
+        <a href="#references">References</a>
+      </nav>
+
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M12 3v2.1M12 18.9V21M4.5 4.5 6 6M18 18l1.5 1.5M3 12h2.1M18.9 12H21M4.5 19.5 6 18M18 6l1.5-1.5" />
+          <circle cx="12" cy="12" r="4.2" />
+        </svg>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="dashboard" id="practice" aria-labelledby="mainTitle">
+        <div class="intro-panel">
+          <div class="intro-copy">
+            <p class="eyebrow">Academic and General Training</p>
+            <h1 id="mainTitle">IELTS preparation, organized for today.</h1>
+            <p class="lead">
+              Build skill in Listening, Reading, Writing, and Speaking with a focused plan, prompt practice,
+              and a band-score target you can adjust.
+            </p>
+
+            <div class="goal-box" aria-label="Band score goal">
+              <div>
+                <span class="label">Band goal</span>
+                <strong id="bandValue">7.0</strong>
+              </div>
+              <input id="bandGoal" type="range" min="5" max="9" value="7" step="0.5" />
+            </div>
+
+            <div class="intro-actions">
+              <a class="primary-action" href="#planner">Start today's plan</a>
+              <a class="secondary-action" href="#prompts">Get a prompt</a>
+            </div>
+          </div>
+
+          <figure class="study-visual">
+            <img src="assets/study-panel.svg" alt="IELTS study desk with notes, headphones, timer, and practice cards" />
+          </figure>
+        </div>
+
+        <aside class="timer-panel" aria-labelledby="timerTitle">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Focus block</p>
+              <h2 id="timerTitle">25:00</h2>
+            </div>
+            <span class="status-pill" id="timerStatus">Ready</span>
+          </div>
+
+          <div class="timer-ring" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+              <circle class="ring-progress" id="timerProgress" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <span id="timerMode">Practice</span>
+          </div>
+
+          <div class="timer-controls">
+            <button class="icon-button control-button" id="startTimer" type="button" aria-label="Start timer">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z" /></svg>
+            </button>
+            <button class="icon-button control-button" id="pauseTimer" type="button" aria-label="Pause timer">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z" /></svg>
+            </button>
+            <button class="icon-button control-button" id="resetTimer" type="button" aria-label="Reset timer">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6" /><path d="M20 9a8 8 0 0 0-13.7-3.7L4 7.6M4 15a8 8 0 0 0 13.7 3.7L20 16.4" /></svg>
+            </button>
+          </div>
+        </aside>
+      </section>
+
+      <section class="score-strip" aria-label="Study snapshot">
+        <article class="metric-card">
+          <span>Vocabulary</span>
+          <strong>18</strong>
+          <p>words this week</p>
+        </article>
+        <article class="metric-card accent-blue">
+          <span>Writing</span>
+          <strong>2</strong>
+          <p>essays pending</p>
+        </article>
+        <article class="metric-card accent-coral">
+          <span>Speaking</span>
+          <strong>4</strong>
+          <p>cue cards saved</p>
+        </article>
+        <article class="metric-card accent-amber">
+          <span>Reading</span>
+          <strong>62</strong>
+          <p>minutes practiced</p>
+        </article>
+      </section>
+
+      <section class="content-section" aria-labelledby="modulesTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Skill modules</p>
+          <h2 id="modulesTitle">Choose a practice lane</h2>
+        </div>
+
+        <div class="module-shell">
+          <div class="tabs" role="tablist" aria-label="IELTS modules">
+            <button class="tab is-active" id="tab-listening" type="button" role="tab" aria-selected="true" data-module="listening">Listening</button>
+            <button class="tab" id="tab-reading" type="button" role="tab" aria-selected="false" data-module="reading">Reading</button>
+            <button class="tab" id="tab-writing" type="button" role="tab" aria-selected="false" data-module="writing">Writing</button>
+            <button class="tab" id="tab-speaking" type="button" role="tab" aria-selected="false" data-module="speaking">Speaking</button>
+          </div>
+
+          <article class="module-card" id="moduleCard">
+            <div>
+              <p class="eyebrow" id="moduleType">Listening</p>
+              <h3 id="moduleTitle">Train for detail, sequence, and spelling.</h3>
+            </div>
+            <p id="moduleSummary">
+              Practice with section-by-section audio habits: preview questions, predict answer types,
+              and check plural endings before moving on.
+            </p>
+            <ul class="drill-list" id="moduleDrills"></ul>
+            <div class="module-resources" aria-label="Recommended references for this module">
+              <span>Best from your PDFs</span>
+              <div id="moduleResources"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section planner-grid" id="planner" aria-labelledby="plannerTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Daily planner</p>
+          <h2 id="plannerTitle">Today's study path</h2>
+        </div>
+
+        <div class="task-board">
+          <label class="task-item">
+            <input type="checkbox" data-task="listen" />
+            <span>Listening: one Section 3 transcript review</span>
+          </label>
+          <label class="task-item">
+            <input type="checkbox" data-task="read" />
+            <span>Reading: one passage with paragraph headings</span>
+          </label>
+          <label class="task-item">
+            <input type="checkbox" data-task="write" />
+            <span>Writing: Task 2 outline plus introduction</span>
+          </label>
+          <label class="task-item">
+            <input type="checkbox" data-task="speak" />
+            <span>Speaking: two-minute cue card response</span>
+          </label>
+        </div>
+
+        <article class="progress-card">
+          <p class="eyebrow">Completion</p>
+          <strong id="completionValue">0%</strong>
+          <div class="progress-track" aria-hidden="true">
+            <span id="completionBar"></span>
+          </div>
+          <p id="completionMessage">Start with the task that feels easiest.</p>
+        </article>
+      </section>
+
+      <section class="content-section prompt-grid" id="prompts" aria-labelledby="promptsTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Prompt lab</p>
+          <h2 id="promptsTitle">Practice with fresh topics</h2>
+        </div>
+
+        <article class="prompt-card">
+          <div class="prompt-head">
+            <span>Writing Task 2</span>
+            <button class="icon-button" id="newWritingPrompt" type="button" aria-label="New writing prompt">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6" /><path d="M20 9a8 8 0 0 0-13.7-3.7L4 7.6M4 15a8 8 0 0 0 13.7 3.7L20 16.4" /></svg>
+            </button>
+          </div>
+          <p id="writingPrompt"></p>
+        </article>
+
+        <article class="prompt-card">
+          <div class="prompt-head">
+            <span>Speaking Part 2</span>
+            <button class="icon-button" id="newSpeakingPrompt" type="button" aria-label="New speaking prompt">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6" /><path d="M20 9a8 8 0 0 0-13.7-3.7L4 7.6M4 15a8 8 0 0 0 13.7 3.7L20 16.4" /></svg>
+            </button>
+          </div>
+          <p id="speakingPrompt"></p>
+        </article>
+      </section>
+
+      <section class="content-section reference-section" id="references" aria-labelledby="referencesTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Reference library</p>
+          <h2 id="referencesTitle">Your IELTS PDFs, ready to open</h2>
+        </div>
+
+        <div class="reference-layout">
+          <article class="reference-plan">
+            <p class="eyebrow">How to use them</p>
+            <h3>Pick one core guide, then one skill file.</h3>
+            <p>
+              Use the all-in-one or cheat sheet for quick orientation, then switch to Writing,
+              Reading, Vocabulary, or Speaking based on today's study task.
+            </p>
+          </article>
+
+          <div class="reference-browser">
+            <div class="reference-filters" role="tablist" aria-label="Reference filters">
+              <button class="filter-button is-active" type="button" data-filter="all">All</button>
+              <button class="filter-button" type="button" data-filter="writing">Writing</button>
+              <button class="filter-button" type="button" data-filter="reading">Reading</button>
+              <button class="filter-button" type="button" data-filter="vocabulary">Vocabulary</button>
+              <button class="filter-button" type="button" data-filter="speaking">Speaking</button>
+              <button class="filter-button" type="button" data-filter="overview">Overview</button>
+            </div>
+
+            <div class="reference-grid" id="referenceGrid" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
